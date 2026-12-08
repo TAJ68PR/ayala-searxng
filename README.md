@@ -23,6 +23,15 @@ Both files are mounted read-only into the SearXNG container in `docker-compose.y
 - ./custom/ayala-logo.png:/usr/local/searxng/searx/static/themes/simple/img/ayala-logo.png:ro
 ```
 
+The footer of every page links back to this repository ("Site source code"), set in SearXNG's `settings.yml`:
+
+```yaml
+brand:
+  custom:
+    links:
+      "Site source code": https://github.com/TAJ68PR/ayala-searxng
+```
+
 ## Logo
 
 `static/ayala-logo.png` is the Ayala PC Repair logo. It is not part of SearXNG, is not covered by the AGPL,
