@@ -1,0 +1,12 @@
+{% extends "simple/base.html" %}
+{% from 'simple/icons.html' import icon_big %}
+{% block content %}
+{# Custom home page: Ayala PC Repair logo + "Search powered by SearXNG" in place of the SearXNG logo. #}
+<div class="index">
+    <div class="title" style="background:none;min-height:0;margin:3rem auto 2rem;text-align:center">
+      <img src="{{ url_for('static', filename='themes/simple/img/ayala-logo.png') }}" alt="Ayala PC Repair" width="180" height="191" style="display:block;width:180px;max-width:50%;height:auto;margin:0 auto 1rem">
+      <h1 style="visibility:visible;font-size:1.6em;font-weight:normal;margin:0">Search powered by <a href="https://github.com/searxng/searxng" style="font-weight:bold">SearXNG</a></h1>
+    </div>
+    {% include 'simple/simple_search.html' %}
+</div>
+{% endblock %}
